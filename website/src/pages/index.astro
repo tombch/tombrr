@@ -5,7 +5,7 @@ import LinkItem from "../components/LinkItem.astro";
 
 const LINKS = [
   {
-    name: "Spotify",
+    name: "spotify",
     url: "https://open.spotify.com/artist/5v3dbzbBWBzvfmZc35IZmA?si=3jNONvWwShC2ZYokwq7W6A",
     icon: {
       name: "simple-icons:spotify",
@@ -13,7 +13,7 @@ const LINKS = [
     },
   },
   {
-    name: "Soundcloud",
+    name: "soundcloud",
     url: "https://soundcloud.com/tombrr/",
     icon: {
       name: "simple-icons:soundcloud",
@@ -21,7 +21,7 @@ const LINKS = [
     },
   },
   {
-    name: "Bandcamp",
+    name: "bandcamp",
     url: "https://tombrr.bandcamp.com/",
     icon: {
       name: "simple-icons:bandcamp",
@@ -45,11 +45,9 @@ const LINKS = [
     <meta name="viewport" content="width=device-width" />
     <meta name="generator" content={Astro.generator} />
   </head>
-  <body class="bg-neutral-950 font-serif text-lg">
+  <body class="bg-black font-serif text-lg">
     <div class="flex items-center justify-center px-5 py-12">
-      <div
-        class="flex flex-col w-full max-w-xl text-yellow-200 items-center gap-5"
-      >
+      <div class="flex flex-col w-full max-w-xl text-yellow-200 items-center gap-4">
         <img
           src={me.src}
           class="size-48 rounded-full object-cover md:size-56"
@@ -65,9 +63,12 @@ const LINKS = [
           height="352"
           allowfullscreen=""
           allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-          loading="lazy"></iframe>
-        <ul class="space-y-2 w-full">
-          {LINKS.map((link) => <LinkItem link={link} />)}
+          loading="lazy"
+        ></iframe>
+        <ul class="space-y-3 w-full">
+          {LINKS.map((link) => (
+            <LinkItem link={link} />
+          ))}
         </ul>
       </div>
     </div>
